@@ -1,9 +1,6 @@
 allowBuilds:
   '@vscode/vsce-sign': true
-  unrs-resolver: true
 enablePrePostScripts: true
-minimumReleaseAgeExclude:
-  - '@kitschpatrol/chagent@0.4.0'
 nodeLinker: hoisted
 peerDependencyRules:
   allowedVersions:
