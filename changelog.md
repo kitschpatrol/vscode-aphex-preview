@@ -5,7 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
+
+## [1.0.3] - 2026-12-02
+
+### Documentation
+
+- Link to the changelog from the README’s contributing section, document `chagent`, and simplify the guidance on unsolicited pull requests.
 
 ### Maintenance
 
@@ -14,6 +20,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update CI and release actions, and move automated dependency updates to a monthly schedule with a consistent pull-request title.
 - Exclude loopback URLs from link checks and allow checks with no discovered links to pass.
 - Remove obsolete pnpm build approvals and release-age exemptions, and add an ESLint 10 peer compatibility rule for the development accessibility linter.
+- Backfill the changelog, run `chagent` 0.8 from `pnpm release` to generate future entries, and upgrade the GitHub release-notes action to v3.
+- Update shared-config to 8.15, VSCE to 4.1.1, and pnpm to 12.25.1, and adopt the shared defaults for changelog lint exclusions and Knip’s `chagent` exclusion.
+- Update the pinned GitHub Actions for pnpm setup, repository metadata synchronization, and dependency-update pull requests.
+- Remove the pnpm build approval for `unrs-resolver` after it drops its postinstall script.
 
 ## [1.0.2] - 2026-10-06
 
@@ -58,7 +68,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Set up TypeScript builds, shared linting, hover integration tests, Linux/macOS/Windows CI, and automated VSIX packaging and releases.
 
-[Unreleased]: https://github.com/kitschpatrol/vscode-aphex-preview/compare/v1.0.2...HEAD
 [1.0.0]: https://github.com/kitschpatrol/vscode-aphex-preview/releases/tag/v1.0.0
 [1.0.1]: https://github.com/kitschpatrol/vscode-aphex-preview/compare/v1.0.0...v1.0.1
 [1.0.2]: https://github.com/kitschpatrol/vscode-aphex-preview/compare/v1.0.1...v1.0.2
+[1.0.3]: https://github.com/kitschpatrol/vscode-aphex-preview/compare/v1.0.2...v1.0.3
